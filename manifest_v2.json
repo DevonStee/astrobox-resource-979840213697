@@ -97,6 +97,12 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "LUME RADAR",
+        "description": "## What's new\n\n- Added **Xiaomi Smart Band 9** and **REDMI Watch 5**\n\n## Supported devices\n\n- Xiaomi Smart Band 10 / 11 (incl. NFC)\n- Xiaomi Smart Band 9\n- Xiaomi Smart Band 9 Pro / 10 Pro\n- REDMI Watch 5 / 6\n\n## Description\n\nLUME RADAR — green radar face, CRT bar digits\n\nThe rounded end at the bottom of the screen holds the center of a radar, with most of the scale marks and range rings off-screen. The scan sector, together with the bearing scale, turns 6° each minute, one full turn per hour; the scan line with its afterglow is the second hand, sweeping the whole screen in a minute\n\nThe time is green digits made from rows of round-ended bars. Three dots of light below mark heart rate, battery and steps, with the weekday and date at the top; in AOD only the dark-green bar time remains\n\nUpdate: added a REDMI Watch 6 version\n\nDue to AstroBox platform limits, Live Photos can't be uploaded. To see the screen-on and AOD animations, plus detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好\n\nPaid face resources will be updated later through the Afdian platform built into AstroBox"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
