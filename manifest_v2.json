@@ -101,6 +101,10 @@
       "en": {
         "name": "LUME RADAR",
         "description": "## What's new\n\n- Added **Xiaomi Smart Band 9** and **REDMI Watch 5**\n\n## Supported devices\n\n- Xiaomi Smart Band 10 / 11 (incl. NFC)\n- Xiaomi Smart Band 9\n- Xiaomi Smart Band 9 Pro / 10 Pro\n- REDMI Watch 5 / 6\n\n## Description\n\nLUME RADAR — green radar face, CRT bar digits\n\nThe rounded end at the bottom of the screen holds the center of a radar, with most of the scale marks and range rings off-screen. The scan sector, together with the bearing scale, turns 6° each minute, one full turn per hour; the scan line with its afterglow is the second hand, sweeping the whole screen in a minute\n\nThe time is green digits made from rows of round-ended bars. Three dots of light below mark heart rate, battery and steps, with the weekday and date at the top; in AOD only the dark-green bar time remains\n\nUpdate: added a REDMI Watch 6 version\n\nDue to AstroBox platform limits, Live Photos can't be uploaded. To see the screen-on and AOD animations, plus detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好\n\nPaid face resources will be updated later through the Afdian platform built into AstroBox"
+      },
+      "ja": {
+        "name": "夜光レーダー LUME RADAR",
+        "description": "## 今回の更新\n\n- **Xiaomi Smart Band 9**、**REDMI Watch 5** を追加\n\n## 対応デバイス\n\n- Xiaomi Smart Band 10 / 11（NFC版含む）\n- Xiaomi Smart Band 9\n- Xiaomi Smart Band 9 Pro / 10 Pro\n- REDMI Watch 5 / 6\n\n## 説明\n\nLUME RADAR — 緑のレーダー文字盤、CRT 風の横棒数字\n\n画面下部の丸い端にレーダーの中心があり、目盛りや距離環のほとんどは画面の外にあります。スキャン扇形は方位目盛りと一緒に 1 分ごとに 6° 回り、1 時間でひと回りします。残光を引くスキャンラインが秒針で、1 分で画面全体を掃きます\n\n時刻は端の丸い横棒を何列も並べた緑の数字です。下の三つの光点が心拍数、バッテリー、歩数を示し、上には曜日と日付があります。常時表示(AOD)では暗い緑の横棒の時刻だけが残ります\n\n更新：REDMI Watch 6 版を追加しました\n\nAstroBox の仕様上、ライブフォトをアップロードできません。画面点灯時と AOD のアニメーションや、詳しい使い方の説明は、小紅書（RedNote）の @叫我Brin就好 をご覧ください\n\n今後、有料文字盤のリソースは AstroBox に組み込まれた Afdian を通じて更新していきます"
       }
     },
     "enableAstroBoxCreatorFeatures": true
